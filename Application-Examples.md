@@ -31,13 +31,13 @@ Application is as follows:
 
 We use the following instruction:
 ```bash
-python3 -m arekit_ss.sample --writer csv --source nerel --sampler prompt \
---prompt "For text: '{text}', is the relation of type {label_val} from '{s_val}' towards '{t_val}'? Answer yes or no, and explain why if no." \
---src_lang ru --dest_lang en --text_parser lm --splits train:test
+python3 -m arekit_ss.sample --writer csv --source nerel --sampler prompt --src_lang ru --dest_lang en \
+--prompt "For text: '{text}', is the relation of type {label_val} from '{s_val}' towards '{t_val}'? Answer yes or no, and explain why if no." \ 
+--text_parser lm --splits train:test
 ```
 
 ```bash
- python3 -m arekit_ss.sample --writer csv --source nerel-bio --sampler prompt \
- --prompt "For the text part of the PubMed abstract: '{text}', is the relation of type {label_val} from '{s_val}' towards '{t_val}'? Answer yes or no, and explain why if no." \
- --dest_lang en --text_parser lm --splits train:test
+python3 -m arekit_ss.sample --writer csv --source nerel-bio --sampler prompt --dest_lang en \
+--prompt "For the text part of the PubMed abstract: '{text}', is the relation of type {label_val} from '{s_val}' towards '{t_val}'? Answer yes or no, and explain why if no." \
+--text_parser lm --splits train:test
 ```
