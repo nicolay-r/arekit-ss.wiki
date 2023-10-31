@@ -1,6 +1,8 @@
 # Sampling for BERT fine-tunining in setiment text classification
 
-**[[original-post]](https://github.com/nicolay-r/arekit-ss/issues/73)**
+![](https://img.shields.io/badge/arekit\_ss\-0.24.0-orange.svg)
+[![](https://img.shields.io/badge/original\_post-purple.svg)](https://github.com/nicolay-r/arekit-ss/issues/73)
+
 
 Considernig `RuAttitudes` collection for training models in English
 ```bash
@@ -16,7 +18,8 @@ python3 -m arekit_ss.sample --writer jsonl --source rusentrel --sampler bert --d
 
 # Fact-checking Large Language Models
 
-**[[original-post]](https://github.com/nicolay-r/arekit-ss/issues/52)**
+![](https://img.shields.io/badge/arekit\_ss\-0.24.0-orange.svg)
+[![](https://img.shields.io/badge/original\_post-purple.svg)](https://github.com/nicolay-r/arekit-ss/issues/52)
 
 
 Treat as framework for polishing datasets.
