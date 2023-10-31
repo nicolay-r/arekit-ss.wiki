@@ -1,5 +1,7 @@
 # Sampling for BERT fine-tunining in setiment text classification
 
+[[original-post]](https://github.com/nicolay-r/arekit-ss/issues/73)
+
 Considernig `RuAttitudes` collection for training models in English
 ```bash
 python3 -m arekit_ss.sample --writer jsonl --source ruattitudes --sampler bert --dest_lang en --text_parser lm
@@ -13,6 +15,9 @@ python3 -m arekit_ss.sample --writer jsonl --source rusentrel --sampler bert --d
 
 
 # Fact-checking Large Language Models
+
+[[original-post]](https://github.com/nicolay-r/arekit-ss/issues/52)
+
 
 Treat as framework for polishing datasets.
 
