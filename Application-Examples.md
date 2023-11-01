@@ -6,11 +6,11 @@
 
 Considernig `RuAttitudes` collection for training models in English
 ```bash
-python3 -m arekit_ss.sample --writer jsonl --source ruattitudes --sampler bert --dest_lang en --text_parser lm
+python3 -m arekit_ss.sample --writer jsonl --source ruattitudes --sampler bert --dest_lang en
 ```
 And the same for `RuSentRel`, the overall instruction is pretty much similar:
 ```bash
-python3 -m arekit_ss.sample --writer jsonl --source rusentrel --sampler bert --dest_lang en --text_parser lm
+python3 -m arekit_ss.sample --writer jsonl --source rusentrel --sampler bert --dest_lang en
 ```
 
 > :exclamation: **IMPORTANT**: You might be interested to manually **BALANCE** the result sampled data.
@@ -33,11 +33,11 @@ We use the following instruction:
 ```bash
 python3 -m arekit_ss.sample --writer csv --source nerel --sampler prompt --src_lang ru --dest_lang en \
 --prompt "For text: '{text}', is the relation of type {label_val} from '{s_val}' towards '{t_val}'? Answer yes or no, and explain why if no." \ 
---text_parser lm --splits train:test
+--splits train:test
 ```
 
 ```bash
 python3 -m arekit_ss.sample --writer csv --source nerel-bio --sampler prompt --dest_lang en \
 --prompt "For the text part of the PubMed abstract: '{text}', is the relation of type {label_val} from '{s_val}' towards '{t_val}'? Answer yes or no, and explain why if no." \
---text_parser lm --splits train:test
+--splits train:test
 ```
